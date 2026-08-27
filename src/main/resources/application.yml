@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+# Intensities below are EXAMPLE values for local/dev use.
+# They are not official EcoLogistics emission factors. Replace them with
+# organization-supplied figures before any production reporting.
+carbon-tracker:
+  intensities:
+    ELECTRICO:
+      base-kg-per-km: 0.08
+      cargo-kg-per-tonne-km: 0.010
+    DIESEL:
+      base-kg-per-km: 0.70
+      cargo-kg-per-tonne-km: 0.062
+    HIBRIDO:
+      base-kg-per-km: 0.45
+      cargo-kg-per-tonne-km: 0.040
